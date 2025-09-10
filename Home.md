@@ -1,7 +1,7 @@
 # AI Assistant
 
 ## Overview
-AI Assistant is an interface to the OpenAI ChatGPT API. It can be modified to serve many purposes.
+AI Assistant is an interface to the OpenAI ChatGPT API. Think of a web browser and then think ai browser. AI Assistant is the beginning of that browser.
 
 ## File Structure
 ### UI Layer (`ui/`)
