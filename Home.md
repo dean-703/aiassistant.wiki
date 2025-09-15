@@ -5,8 +5,9 @@ AI Assistant is an interface to the OpenAI ChatGPT API. Think of a web browser a
 
 ## Versions
 - Version 1 **HyperLink** is pretty solid now
-- Version 2 **Salvador** is on the way with image generation
-- Version 3 **Socrates** with TextToSpeech
+- Version 2 **Socrates** with TextToSpeech
+- Version 3 **Salvador** with image generation
+
 
 ## File Structure
 ### UI Layer (`ui/`)
