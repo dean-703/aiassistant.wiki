@@ -3,11 +3,6 @@
 ## Overview
 AI Assistant is an interface to the OpenAI ChatGPT API. Think of a web browser and then think ai browser. AI Assistant is the beginning of that browser.
 
-## Versions
-- Version 1 **HyperLink** is pretty solid now
-- Version 2 **Socrates** with TextToSpeech
-- Version 3 **Salvador** with image generation
-
 
 ## File Structure
 ### UI Layer (`ui/`)
@@ -36,10 +31,3 @@ AI Assistant is an interface to the OpenAI ChatGPT API. Think of a web browser a
 - **ConfigurationException.java** - Config-related errors
 - **ErrorHandler.java** - Centralized error handling
 - **FileManager.java** - File system operations
-
-
-## Contributing
-Contributors and collaborators wanted.
-
-## License
-This project is licensed under the Apache License.
